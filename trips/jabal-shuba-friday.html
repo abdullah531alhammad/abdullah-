@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>صباح الجمعة في جبل الشعبة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=Reem+Kufi:wght@600;700&display=swap">
+<style>
+/*
+VOICE: دليل رحلة هادئ وعملي، لشباب طالعين قبل الشروق
+IDEA: ورقة طريق مطوية — جدول بالوقت، ثم بطاقات فعاليات، ثم قائمة تجهيز
+PICTURE: جبل مسطح القمة من الحجر الجيري، شمس تطلع، وبحر نخيل تحت
+COLOUR and TYPE: أخضر نخيل عميق، حجر جيري فاتح، لون الفجر المرجاني؛ Reem Kufi للعناوين وIBM Plex Arabic للنص
+LAYOUT: عنوان ثم المشهد ثم الجدول، والباقي أقسام بعرض كامل
+*/
+:root{color-scheme:light dark;
+--bg:light-dark(#f7f2e8,#121a15);--ink:light-dark(#1b241e,#ece6d8);--mute:light-dark(#5b665e,#a9b2aa);
+--palm:light-dark(#1f3b2d,#0d1a13);--stone:light-dark(#ece2cf,#1b2620);--card:light-dark(#fffdf8,#18221c);
+--line:light-dark(#dccfb6,#2c3a31);--dawn:#ff7a59;--dawn-ink:light-dark(#b6431f,#ff9a7d);--warn:light-dark(#fff1d6,#2b2414)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.75 "IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Reem Kufi","IBM Plex Sans Arabic",sans-serif;line-height:1.2;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,6vw,52px)}h2{font-size:clamp(24px,3.4vw,32px);margin-bottom:14px}h3{font-size:19px;margin-bottom:6px}
+p{margin:0 0 10px}a{color:var(--dawn-ink)}
+.band{padding:clamp(28px,4vw,60px) max(5vw,16px)}.wrap{max-width:1100px;margin:0 auto}
+.hero{background:var(--palm);color:#f4ecdc;padding-bottom:0}
+.hero .sub{color:#d9cdb3;font-size:17px;margin-top:10px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 22px}
+.meta span{background:#ffffff14;border:1px solid #ffffff26;border-radius:999px;padding:4px 14px;font-size:14.5px;white-space:nowrap}
+.scene{display:block;width:100%;height:clamp(190px,30vw,360px)}
+.toc{display:flex;gap:6px;overflow-x:auto;padding:12px max(5vw,16px);background:var(--stone);border-bottom:1px solid var(--line)}
+.toc a{flex:none;text-decoration:none;color:var(--ink);padding:8px 14px;border-radius:999px;font-size:14.5px;min-height:40px;display:flex;align-items:center}
+.toc a:hover,.toc a:focus-visible{background:var(--card);outline:2px solid var(--dawn)}
+@media(min-width:900px){.toc{position:sticky;top:0;z-index:5}}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+.note{background:var(--warn);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:12px}
+.note b{color:var(--dawn-ink)}
+.tl{list-style:none;margin:0;padding:0;border-inline-start:3px solid var(--line)}
+.tl li{display:grid;grid-template-columns:88px minmax(0,1fr);gap:14px;padding:12px 0 12px 0;position:relative}
+.tl li::before{content:"";position:absolute;inset-inline-start:-9px;top:20px;width:15px;height:15px;border-radius:50%;background:var(--bg);border:3px solid var(--palm)}
+.tl li.key::before{background:var(--dawn);border-color:var(--dawn)}
+.tl time{font-family:"Reem Kufi",sans-serif;font-size:22px;padding-inline-start:18px;white-space:nowrap;color:var(--palm)}
+:root[data-theme=dark] .tl time{color:#9fd0b0}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .tl time{color:#9fd0b0}}
+.tl b{display:block}.tl small{color:var(--mute);font-size:14.5px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.card .tag{display:inline-block;font-size:13px;color:var(--mute);margin-bottom:4px}
+.card dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 10px;margin:10px 0 0;font-size:15px}
+.card dt{color:var(--mute)}.card dd{margin:0}
+.en{display:block;direction:ltr;text-align:right;font-weight:600;color:var(--dawn-ink)}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:14px;overflow:hidden;font-size:15.5px}
+th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:start;vertical-align:top}
+th{background:var(--stone);font-weight:700}
+.nowrap{white-space:nowrap}
+.check{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:8px}
+.check label{display:flex;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;min-height:48px;cursor:pointer}
+.check input{width:20px;height:20px;accent-color:var(--palm);flex:none}
+.check input:checked+span{text-decoration:line-through;color:var(--mute)}
+.count{color:var(--mute);font-size:14.5px;margin:-6px 0 12px}
+.opinion{background:var(--palm);color:#f4ecdc}.opinion h2{color:#fff}
+.opinion ol{padding-inline-start:22px;margin:0}.opinion li{margin-bottom:10px}.opinion b{color:#ffc2ad}
+.src{font-size:14.5px;color:var(--mute)}.src li{margin-bottom:4px}
+.sun{transform-origin:50% 100%;animation:rise 4s ease-out both}
+@keyframes rise{from{transform:translateY(40px);opacity:.3}to{transform:none;opacity:1}}
+@media(prefers-reduced-motion:reduce){.sun{animation:none}html{scroll-behavior:auto}}
+@media(max-width:600px){.tl li{grid-template-columns:70px minmax(0,1fr);gap:10px}.tl time{font-size:18px;padding-inline-start:14px}
+table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}
+.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:7.5em;text-align:start}
+.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7em;white-space:normal;color:var(--mute);font-weight:600}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band hero">
+  <div class="wrap">
+    <h1>صباح الجمعة في جبل الشعبة</h1>
+    <p class="sub">دعاء الندبة مع الشروق، وبعده فعاليات شبابية مجانية بالكامل، ولا تحتاج جهة منظمة ولا بوابة مفتوحة.</p>
+    <div class="meta">
+      <span>الجمعة ٤ ديسمبر ٢٠٢٦</span>
+      <span>الفجر تقريباً ٤:٥٠</span>
+      <span>الشروق تقريباً ٦:١٢</span>
+      <span>الجو الفجر ١٣–١٦° وهواء على القمة</span>
+      <span>التكلفة صفر</span>
+    </div>
+  </div>
+  <svg class="scene" viewBox="0 0 1200 360" preserveAspectRatio="xMidYMax slice" role="img" aria-label="رسم لجبل مسطح القمة والشمس تشرق فوق النخيل">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f3b2d"/><stop offset=".55" stop-color="#6b5a4a"/><stop offset="1" stop-color="#f2a27f"/></linearGradient>
+      <radialGradient id="glow" cx="50%" cy="100%" r="60%"><stop offset="0" stop-color="#ffd3a8" stop-opacity=".95"/><stop offset="1" stop-color="#ffd3a8" stop-opacity="0"/></radialGradient>
+      <linearGradient id="mesa" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e7d4b3"/><stop offset="1" stop-color="#b39470"/></linearGradient>
+      <linearGradient id="mesaS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9c7d5c"/><stop offset="1" stop-color="#6e5640"/></linearGradient>
+      <g id="palm"><path d="M0 0 q3 -40 1 -78" stroke="#0f2219" stroke-width="5" fill="none"/>
+        <path d="M1 -78 q-28 -6 -44 12 M1 -78 q26 -8 42 10 M1 -78 q-18 -20 -38 -16 M1 -78 q16 -22 36 -16 M1 -78 q-4 -22 -2 -30" stroke="#0f2219" stroke-width="6" fill="none" stroke-linecap="round"/></g>
+    </defs>
+    <rect width="1200" height="360" fill="url(#sky)"/>
+    <ellipse cx="860" cy="250" rx="420" ry="200" fill="url(#glow)"/>
+    <circle class="sun" cx="860" cy="232" r="46" fill="#ffb08c"/>
+    <path d="M120 250 L230 150 L640 140 L760 250 Z" fill="url(#mesaS)"/>
+    <path d="M230 150 L640 140 L700 190 L280 196 Z" fill="url(#mesa)"/>
+    <path d="M230 150 L640 140" stroke="#fff2d8" stroke-width="3" opacity=".8"/>
+    <path d="M280 196 L700 190 L760 250 L120 250 Z" fill="#7d6247" opacity=".55"/>
+    <g fill="#f4ecdc"><circle cx="420" cy="141" r="5"/><circle cx="440" cy="141" r="5"/><circle cx="460" cy="140" r="5"/><circle cx="480" cy="140" r="5"/></g>
+    <rect y="250" width="1200" height="110" fill="#1f3b2d"/>
+    <g>
+      <use href="#palm" x="40" y="300"/><use href="#palm" x="110" y="320"/><use href="#palm" x="190" y="296"/><use href="#palm" x="270" y="330"/>
+      <use href="#palm" x="350" y="305"/><use href="#palm" x="430" y="328"/><use href="#palm" x="510" y="300"/><use href="#palm" x="590" y="326"/>
+      <use href="#palm" x="670" y="298"/><use href="#palm" x="750" y="324"/><use href="#palm" x="830" y="302"/><use href="#palm" x="910" y="330"/>
+      <use href="#palm" x="990" y="300"/><use href="#palm" x="1070" y="322"/><use href="#palm" x="1150" y="300"/>
+    </g>
+  </svg>
+</header>
+
+<nav class="toc" aria-label="أقسام الملف">
+  <a href="#notes">قبل لا تطلعون</a><a href="#plan">الجدول</a><a href="#onsite">فعاليات على الجبل</a><a href="#photo">جولة التصوير</a>
+  <a href="#nearby">أماكن قريبة</a><a href="#planb">الخطة البديلة</a><a href="#pack">التجهيزات</a><a href="#safety">السلامة</a><a href="#opinion">رأيي الصريح</a>
+</nav>
+
+<main>
+<section class="band" id="notes"><div class="wrap">
+  <h2>قبل لا تطلعون: ثلاث نقاط مهمة</h2>
+  <div class="note"><b>رابط الخريطة ما انفتح عندي</b> بسبب قيود الشبكة، فبنيت الملف على أن الموقع هو <b>جبل الشعبة شمال شرق الهفوف</b>، شرق قرية الشعبة وشمال حي الإسكان. إذا الدبوس عندك يودّي لمكان ثاني، قل لي وأعدّل.</div>
+  <div class="note"><b>مرافق المنتزه المسيّجة لا تعتمدون عليها:</b> الشلالات والتلفريك والقوارب والألعاب تشتغل بالمساء حسب الأخبار المنشورة، وغالباً مقفلة الصبح. الملف كله مبني على الجبل نفسه وحوافه وسفحه والطرق المفتوحة.</div>
+  <div class="note"><b>الأوقات تقريبية:</b> تأكدوا من وقت الفجر والشروق من تطبيق الصلاة ليلة الخميس، الفرق ممكن يكون دقيقتين أو ثلاث.</div>
+</div></section>
+
+<section class="band" id="plan" style="background:var(--stone)"><div class="wrap">
+  <h2>الجدول المقترح</h2>
+  <ol class="tl">
+    <li><time>٤:٥٠</time><div><b>صلاة الفجر</b><small>جماعة في أقرب مسجد لنقطة التجمع، أو على الجبل إذا وصلتم بدري.</small></div></li>
+    <li><time>٥:٢٠</time><div><b>التجمع والانطلاق</b><small>سيارتين أو ثلاث بالكثير، وكل سيارة معها كشاف وماء.</small></div></li>
+    <li><time>٥:٤٠</time><div><b>الوصول واختيار الجلسة</b><small>على حافة القمة المطلة على النخيل، بعيد عن الحافة نفسها بمترين على الأقل.</small></div></li>
+    <li class="key"><time>٥:٤٥</time><div><b>دعاء الندبة</b><small>يأخذ تقريباً ٣٠–٤٠ دقيقة، فيخلص مع طلوع الشمس تقريباً ٦:١٢. واحد يقرأ والباقي يرددون، وجهّزوا نسخة مطبوعة أو جوال بإضاءة منخفضة.</small></div></li>
+    <li><time>٦:٢٥</time><div><b>فطور جماعي</b><small>كل واحد يجيب صنف، وشاي وقهوة على موقد غاز صغير.</small></div></li>
+    <li><time>٧:١٠</time><div><b>حلقة القمة</b><small>مشي سريع أو جري أو دراجات، تقريباً ساعة.</small></div></li>
+    <li><time>٨:١٥</time><div><b>مسابقة وألعاب جماعية</b><small>مسابقة عن مضامين الدعاء، وبعدها ألعاب بدون أدوات.</small></div></li>
+    <li><time>٩:٠٠</time><div><b>حملة تنظيف ٢٠ دقيقة</b><small>نطلع والمكان أنظف من ما لقيناه، مع صورة جماعية قبل وبعد.</small></div></li>
+    <li><time>٩:٣٠</time><div><b>امتداد اختياري</b><small>تمشية بين النخيل القريبة، أو جبل القارة من الخارج، أو الرجوع.</small></div></li>
+    <li class="key"><time>١٠:٣٠</time><div><b>الرجوع</b><small>عشان الكل يلحق يتجهز لصلاة الظهر والجمعة، تقريباً ١١:٣٥.</small></div></li>
+  </ol>
+</div></section>
+
+<section class="band" id="onsite"><div class="wrap">
+  <h2>فعاليات على الجبل نفسه</h2>
+  <p style="color:var(--mute)">كلها مجانية، ولا تحتاج تصريح ولا موظف ولا بوابة مفتوحة.</p>
+  <div class="grid">
+    <article class="card"><span class="tag">الفقرة الأساسية</span><h3>الشروق ودعاء الندبة على الحافة</h3>
+      <p>اجلسوا بحيث يكون الشرق قدامكم أو على جنبكم. أول ضوء يطيح على بحر النخيل تحت، وهذي لحظة تعلق في الذاكرة أكثر من أي فعالية ثانية.</p>
+      <dl><dt>المدة</dt><dd>٣٠–٤٠ دقيقة</dd><dt>تحتاجون</dt><dd>فرشات، كشاف رأس، نسخة الدعاء، جاكيت</dd></dl></article>
+
+    <article class="card"><span class="tag">رياضة</span><h3>حلقة القمة مشياً أو جرياً</h3>
+      <p>القمة مستوية وتنعمل عليها حلقة سباق دراجات بطول تقريباً ٥٫٥ كم، وسجلات المسارات تذكر حلقة قرابة ٥ كم في وسط الجبل. للرجوع للطريق المسفلت اتجهوا لبرج الاتصالات.</p>
+      <dl><dt>المدة</dt><dd>٤٥–٧٥ دقيقة</dd><dt>المستوى</dt><dd>سهل إلى متوسط</dd><dt>فكرة</dt><dd>قسّموا الشباب: فريق يمشي وفريق يجري، والتجمع عند نقطة البداية</dd></dl></article>
+
+    <article class="card"><span class="tag">لمن عنده دراجة</span><h3>دراجات جبلية على نفس الحلقة</h3>
+      <p>نفس مسار سباق الدراجات اللي انعمل على القمة. الخوذة إجبارية، وممنوع دخول السيارات أو وقوفها داخل المسارات، اتركوها في المواقف وتحركوا بالدراجة.</p>
+      <dl><dt>المدة</dt><dd>٣ لفات تقريباً ساعة</dd><dt>تحتاجون</dt><dd>دراجة إطارات عريضة، خوذة، منفاخ</dd></dl></article>
+
+    <article class="card"><span class="tag">تحدي</span><h3>تحدي الصعود من السفح</h3>
+      <p>بدل ما تطلعون بالسيارة للقمة كلها، نزّلوا الشباب عند السفح واطلعوا على الأقدام من الممرات الواضحة. الجبل ارتفاعه تقريباً ٢٤٦ م فوق سطح البحر، والصعود الفعلي من السفح قصير بس ممتع.</p>
+      <dl><dt>شرط</dt><dd>بعد الشروق فقط، ومن الممرات الواضحة، وبدون تسلق على الحواف</dd></dl></article>
+
+    <article class="card"><span class="tag">بدون أدوات</span><h3>مسابقة ثقافية وألعاب جماعية</h3>
+      <p>مسابقة ١٥ سؤال عن مضامين دعاء الندبة والمناسبات القريبة، بفريقين. بعدها ألعاب ما تحتاج أدوات: شد الحبل بحبل واحد، الكراسي بالفرشات، تحدي الذاكرة، سباق الجري القصير على أرض مستوية.</p>
+      <dl><dt>المدة</dt><dd>٤٠ دقيقة</dd><dt>الجائزة</dt><dd>الفريق الخسران يجهّز شاي الجمعة الجاية</dd></dl></article>
+
+    <article class="card"><span class="tag">أثر حقيقي</span><h3>حملة تنظيف تطوعية</h3>
+      <p>أي مكان يطلع له الناس بالمساء تلقون فيه مخلفات. ٢٠ دقيقة بأكياس وقفازات تفرق، وتعطي الطلعة معنى، وتنفع كمحتوى للحساب لو تبون توثقونها.</p>
+      <dl><dt>تحتاجون</dt><dd>أكياس كبيرة وقفازات لكل اثنين</dd></dl></article>
+
+    <article class="card"><span class="tag">هادئة</span><h3>طائرات ورقية</h3>
+      <p>القمة مكشوفة والهواء الصبح غالباً ثابت. طائرة ورقية رخيصة أو مصنوعة يدوياً تسوي جو، خصوصاً لو معكم أعمار صغيرة.</p>
+      <dl><dt>انتبهوا</dt><dd>بعيد عن أسلاك الكهرباء وبرج الاتصالات</dd></dl></article>
+
+    <article class="card"><span class="tag">ختام</span><h3>جلسة حديث وتخطيط</h3>
+      <p>٢٠ دقيقة قبل الرجوع: كل واحد يقول شي يبي ينجزه هالشهر، وتتفقون على الطلعة الجاية ومن يجهّزها. تحوّل الطلعة من مرة وحدة لعادة.</p></article>
+  </div>
+</div></section>
+
+<section class="band" id="photo" style="background:var(--stone)"><div class="wrap">
+  <h2>جولة التصوير: لك أنت تحديداً</h2>
+  <p>الجبل الصبح من أقوى مواقع الأحساء للتصوير: ضباب خفيف فوق النخيل، ضوء جانبي دافئ، وأشخاص كخيال على الحافة. هذي لقطات تستاهل:</p>
+  <div class="grid">
+    <div class="card"><h3>خيال الشباب على الحافة</h3><p>صوّر عكس الشمس أول ما تطلع، والشباب واقفين على الأفق. اضبط التعريض على السماء عشان يطلعون خيال نظيف.</p></div>
+    <div class="card"><h3>بحر النخيل المضغوط</h3><p>بعدسة تقريب طويلة، ركّز على طبقات النخيل والضباب، الضغط البصري يخليها تبان كأنها موج.</p>
+      <span class="en">70–200mm</span><p>أو أطول لو معك.</p></div>
+    <div class="card"><h3>لقطات الدعاء نفسه</h3><p>لا تصور الوجوه أثناء القراءة إلا بموافقة. الأجمل لقطات تفاصيل: يد ماسكة الكتاب، فرشة، فناجين، ضوء الشروق على الصفحة.</p></div>
+    <div class="card"><h3>ريلز للطلعة</h3><p>صوّر كل اللقطات بنفس الإعدادات عشان التلوين بعدين يكون موحد:</p>
+      <span class="en">Log profile · 4K 60fps</span><p>ونصيحة الإيقاع: افتح بالظلام ثم أول خيط ضوء، واقفل بلقطة الحملة بعد التنظيف.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="nearby"><div class="wrap">
+  <h2>أماكن قريبة تقدرون تكمّلون لها</h2>
+  <p style="color:var(--mute)">المسافات تقريبية بالسيارة، تأكدوا منها بالخريطة. ومذكور مع كل مكان إذا كان ممكن يكون مقفل أو مدفوع.</p>
+  <table class="stack">
+    <thead><tr><th>المكان</th><th>المسافة</th><th>وش تسوون فيه</th><th>تنبيه</th></tr></thead>
+    <tbody>
+      <tr><td><b>طرق النخيل حول الشعبة والقرين</b></td><td class="nowrap">٥–١٠ دقائق</td><td>مشي أو دراجات على الطرق الزراعية بين النخيل، الجو الصبح فيها ممتاز.</td><td>امشوا على الطرق العامة فقط، لا تدخلون مزرعة بدون إذن صاحبها.</td></tr>
+      <tr><td><b>مسجد جواثا، الكلابية</b></td><td class="nowrap">١٥–٢٠ دقيقة</td><td>وقفة تاريخية قصيرة عند ثاني مسجد أقيمت فيه الجمعة بعد مسجد النبي ﷺ.</td><td>الموقع ممكن يكون مسيّج، الزيارة من الخارج مجانية.</td></tr>
+      <tr><td><b>جبل القارة من الخارج</b></td><td class="nowrap">٢٠–٣٠ دقيقة</td><td>مشي حول الجبل وبين القرى المحيطة، تكوينات صخرية قوية للتصوير.</td><td>الكهوف من الداخل تشغيلها مرتبط بجهة وغالباً مدفوعة ومواعيدها متأخرة، لا تعتمدون عليها.</td></tr>
+      <tr><td><b>جبل الأربع</b></td><td class="nowrap">غير مؤكدة</td><td>مشهور بتطعيس السيارات، لمن عنده دفع رباعي.</td><td>ما قدرت أتأكد من المسافة، شيكوا الخريطة. وما يناسب لو أغلبكم بسيارات عادية.</td></tr>
+      <tr><td><b>بحيرة الأصفر</b></td><td class="nowrap">٤٠ دقيقة وأكثر</td><td>كثبان وطيور مهاجرة، تقريباً ٥ كم شرق العمران.</td><td>صارت محمية طبيعية من ٢٠١٩، وتحتاج دفع رباعي. لا تناسب صباح جمعة قصير.</td></tr>
+    </tbody>
+  </table>
+</div></section>
+
+<section class="band" id="planb" style="background:var(--stone)"><div class="wrap">
+  <h2>الخطة البديلة إذا الطريق للقمة مقفل</h2>
+  <div class="grid">
+    <div class="card"><h3>البديل الأول: السفح</h3><p>العوائل معروف عنها تجلس عند سفح الجبل وتطالع النخيل. نفس الجلسة ونفس الشروق، والفعاليات كلها تمشي ما عدا حلقة القمة.</p></div>
+    <div class="card"><h3>البديل الثاني: الصعود على الأقدام</h3><p>إذا بوابة السيارات بس هي المقفلة والممرات مفتوحة، اتركوا السيارات واطلعوا مشي بعد ما يطلع الضوء. لا تتجاوزون أي سياج أو منطقة إنشاءات.</p></div>
+    <div class="card"><h3>البديل الثالث: جبل القارة</h3><p>تحركوا مباشرة للقارة، واقرؤوا الدعاء في أي مكان مفتوح عند السفح، وكمّلوا بالمشي حول الجبل.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="pack"><div class="wrap">
+  <h2>قائمة التجهيزات</h2>
+  <p class="count" id="cnt"></p>
+  <ul class="check" id="list"></ul>
+</div></section>
+
+<section class="band" id="safety" style="background:var(--stone)"><div class="wrap">
+  <h2>السلامة</h2>
+  <div class="grid">
+    <div class="card"><h3>الحواف</h3><p>الحجر الجيري يتفتت. لا أحد يوقف على الحافة الفعلية، ولا تسلق على الصخور قبل ما يطلع الضوء كامل.</p></div>
+    <div class="card"><h3>الظلام والبرد</h3><p>توصلون وهو ظلام والهواء على القمة بارد. كشاف لكل شخص، وجاكيت حتى لو حسيتوا الجو حلو في البيت.</p></div>
+    <div class="card"><h3>النار</h3><p>موقد غاز فقط، لا تشبّون حطب على أرض المنتزه. وكل أكياس الأكل ترجع معكم.</p></div>
+    <div class="card"><h3>الطوارئ</h3><p>الهلال الأحمر <b class="nowrap">٩٩٧</b>، والطوارئ الموحد <b class="nowrap">٩١١</b>. شاركوا موقعكم المباشر في قروب الطلعة.</p></div>
+  </div>
+</div></section>
+
+<section class="band opinion" id="opinion"><div class="wrap">
+  <h2>رأيي الصريح</h2>
+  <ol>
+    <li><b>أقوى تركيبة:</b> الشروق مع الدعاء، ثم حلقة القمة، ثم حملة التنظيف. هذي الثلاث تكفي وتعطي الطلعة روح، والباقي إضافات.</li>
+    <li><b>لا تحاولون تسوون كل شي.</b> عندكم تقريباً خمس ساعات قبل الرجوع، وجدول مزحوم يخلي الطلعة ركض بدل ما تكون راحة. اختاروا فعاليتين من البطاقات بالكثير.</li>
+    <li><b>التسلق الحقيقي غير متوفر في الشعبة.</b> الجبل قمة مسطحة وحواف هشة، فأي تسلق فيه خطر بدون فايدة. لو الشباب يبون مغامرة صخرية فعلاً، جبل القارة أنسب، ويكون في طلعة ثانية.</li>
+    <li><b>بحيرة الأصفر تأجل.</b> بعيدة وتحتاج دفع رباعي وصارت محمية، ما تناسب صباح جمعة.</li>
+    <li><b>عيّنوا مسؤول لكل شي:</b> واحد للدعاء، واحد للفطور، واحد للمسابقة، واحد للتنظيف. بدون هذا التوزيع، أغلب الطلعات الجماعية تتأخر ساعة عن موعدها.</li>
+  </ol>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>المصادر</h2>
+  <ul class="src">
+    <li><a href="https://www.akhbaar24.com/article/detail/622888">أخبار ٢٤: افتتاح الجزء العلوي من منتزه جبل الشعبة بالفترة المسائية</a></li>
+    <li><a href="https://www.alyaum.com/articles/6341602">اليوم: مراحل مشروع جبل الشعبة ومرافقه</a></li>
+    <li><a href="https://www.alyaum.com/ampArticle/6190207">اليوم: ارتفاع الجبل وجلسات العوائل عند السفح</a></li>
+    <li><a href="https://furas.momah.gov.sa/en/partner-entities/55472?page=18">منصة فرص: موقع المشروع ومساحته شمال شرق الهفوف</a></li>
+    <li><a href="https://www.trailforks.com/event/6021/">سجل سباق الدراجات الجبلية على قمة الشعبة</a></li>
+    <li><a href="https://trailforks.com/region/hofuf">سجل مسارات الهفوف</a></li>
+    <li><a href="https://sabq.org/article/j7m5t0m">سبق: جبال المنطقة الشرقية</a></li>
+    <li><a href="https://saudipedia.com/article/10511">سعوديبيديا: بحيرة الأصفر</a></li>
+    <li><a href="https://www.alyaum.com/ampArticle/12543">اليوم: القرين والشعبة وعين أم سبعة</a></li>
+  </ul>
+  <p class="src">أغلب الأخبار عن المنتزه من ٢٠٢١ و٢٠٢٢، فمواعيد المرافق ممكن تكون تغيرت.</p>
+</div></section>
+</main>
+
+<script>
+{
+  const items=['كشاف رأس لكل شخص','نسخة دعاء الندبة مطبوعة أو على الجوال','فرشات أو حصير','جاكيت وشماغ للهواء','ماء، لترين لكل شخص','موقد غاز صغير وولاعة','شاي وقهوة وفناجين','فطور، كل واحد صنف','أكياس زبالة كبيرة','قفازات للتنظيف','شنطة إسعافات أولية','باور بنك','حذاء مشي بنعل خشن','أسئلة المسابقة جاهزة','حبل لشد الحبل','الكاميرا وبطاريات احتياط','خوذة لمن معه دراجة','مشاركة الموقع المباشر في القروب'];
+  const key='shuba-pack-v1';
+  let done={};
+  try{done=JSON.parse(localStorage.getItem(key)||'{}')}catch(e){done={}}
+  const list=document.getElementById('list'),cnt=document.getElementById('cnt');
+  list.innerHTML=items.map((t,i)=>`<li><label><input type="checkbox" id="p${i}" data-i="${i}" ${done[i]?'checked':''}><span>${t}</span></label></li>`).join('');
+  const upd=()=>{const n=Object.values(done).filter(Boolean).length;cnt.textContent=`جاهز ${n} من ${items.length}`};
+  list.addEventListener('change',e=>{const i=e.target.dataset.i;if(i==null)return;done[i]=e.target.checked;try{localStorage.setItem(key,JSON.stringify(done))}catch(err){}upd()});
+  upd();
+}
+</script>
+</body>
+</html>
